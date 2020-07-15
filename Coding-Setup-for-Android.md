@@ -34,7 +34,7 @@ After installing ES File Explorer, **Restrict the app's Data and Wifi Usage** an
 * Now delete _assets_ folder.
 
 **Step 4**
-* Now open the Ballistica Repo on Google Chrome.
+* Now open the [Ballistica Repo](https://github.com/efroemling/ballistica) on Google Chrome.
 * Click on assets, src, ba_data/python, _ba.py.
 * Click on Raw Button, Now click on 3 vertical dots in the up left corner and then click on download webpage button.
 
