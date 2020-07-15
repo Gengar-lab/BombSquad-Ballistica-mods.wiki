@@ -15,14 +15,14 @@
 After installing ES File Explorer, **Restrict the app's Data and Wifi Usage** and **disable Auto-Update** in its Settings. _Since it was removed from Play Store because of **[Data Theft](https://www.androidpolice.com/2019/01/18/es-file-explorer-vulnerability-leaves-your-files-exposed-to-anyone-on-the-same-network/?amp)** and **[Fraud](https://en.m.wikipedia.org/wiki/ES_File_Explorer)**._
 
 # Setup Steps
-#### Step 1**
+### Step 1
 * Open My App Sharer.
 * Click on BombSquad, Share, Export to SD.
 * Now choose the location where you want to save the apk. (Let us suppose assume location _Downloads_)
 
 Here we saved the BombSquad apk. 
 
-**Step 2**
+### Step 2
 * Open Es File Explorer.
 * Go to Downloads, Long Click on BombSquad apk, A list of options will appear on bottom screen, Click on More, Open as, Other, Es Zip Viewer,  This time only.
 * Now Click on assets, ballistica_files, ba_data, Long click on python and with it select python-site-packages and data. 
@@ -30,7 +30,7 @@ Here we saved the BombSquad apk.
 
 Here we now have extracted the inner files/scripts of BombSquad which we need. 
 
-**Step 3**
+### Step 3
 * Now a new folder will be there in the Downloads with name **net.froemling.bombsquad**. 
 * Rename the folder to whichever name you want (Let us suppose the name _Froemling_). 
 * Open Froemling, click on assets, ballistica_files, ba_data, python-site-packages.
@@ -39,7 +39,7 @@ Here we now have extracted the inner files/scripts of BombSquad which we need.
 
 Here we have simplified the directory structure. 
 
-**Step 4**
+### Step 4
 * Now open the [Ballistica Repo](https://github.com/efroemling/ballistica) on Google Chrome.
 * Click on assets, src, ba_data/python, _ba.py.
 * Click on Raw Button, Now click on 3 vertical dots in the up left corner and then click on download webpage button.
@@ -48,7 +48,7 @@ Here we have simplified the directory structure.
 
 Here we have downloaded _ba.py, which is a dummy module. **The actual real _ba.py** _exists inside the game_. **Without having the dummy _ba.py in our python folder**, our _IDE would not work and give errors_. Nutshell: It helps our IDEs to work properly while compiling scripts. 
 
-**Step 5**
+### Step 5
 * Open Pydroid 3, Click on 3 horizontal dots in the top left corner, Click on Terminal.A screen will appear.
 * Type ```pip install pylib``` and press done. Now wait till pylib is installed. After that type ```pip install autopep8```.
 * After both are installed you can exit Pydroid 3.
