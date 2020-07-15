@@ -5,8 +5,8 @@
 * Have BombSquad installed on your Device.
 * You have to install:
 >   - My App Sharer (By Jones Chi), 
->   - Pydroid 3,
->   - Pydroid Repository Plugin 
+>   - Pydroid 3, 
+>   - Pydroid Repository Plugin, 
 
 from Play Store.**(NOT SPONSORED)**
 * You have to install _ES File Explorer File Manager **v4.1.9.5.2**_ from Google or anywhere else.
