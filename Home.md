@@ -1,1 +1,1 @@
-Welcome to the BombSquad-Ballistica-mods wiki!
+# Welcome to the BombSquad-Ballistica-mods wiki!
