@@ -20,11 +20,14 @@ After installing ES File Explorer, **Restrict the app's Data and Wifi Usage** an
 * Click on BombSquad, Share, Export to SD.
 * Now choose the location where you want to save the apk. (Let us suppose assume location _Downloads_)
 
+Here we saved the BombSquad apk. 
 **Step 2**
 * Open Es File Explorer.
 * Go to Downloads, Long Click on BombSquad apk, A list of options will appear on bottom screen, Click on More, Open as, Other, Es Zip Viewer,  This time only.
 * Now Click on assets, ballistica_files, ba_data, Long click on python and with it select python-site-packages and data. 
 * Tap on Extract and then on Ok. 
+
+Here we now have extracted the inner files/scripts of BombSquad which we need. 
 
 **Step 3**
 * Now a new folder will be there in the Downloads with name **net.froemling.bombsquad**. 
@@ -33,6 +36,7 @@ After installing ES File Explorer, **Restrict the app's Data and Wifi Usage** an
 * Move all the contents of folder to folder python and delete folder _python-site-packages_. Now move python and data folder to Downloads/Froemling.
 * Now delete _assets_ folder.
 
+Here we have simplified the directory structure. 
 **Step 4**
 * Now open the [Ballistica Repo](https://github.com/efroemling/ballistica) on Google Chrome.
 * Click on assets, src, ba_data/python, _ba.py.
@@ -46,6 +50,8 @@ Here we have downloaded _ba.py, which is a dummy module. The actual real _ba.py 
 * Open Pydroid 3, Click on 3 horizontal dots in the top left corner, Click on Terminal.A screen will appear.
 * Type ```pip install pylib``` and press done. Now wait till pylib is installed. After that type ```pip install autopep8```.
 * After both are installed you can exit Pydroid 3.
+
+Here we have downloaded all the necessary packages to work with compiling of scripts. 
 
 Now your Setup is Ready for Coding.
 
