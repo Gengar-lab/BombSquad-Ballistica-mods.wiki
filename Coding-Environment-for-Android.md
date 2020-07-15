@@ -46,7 +46,7 @@ Here we have **simplified the directory structure**.
 * Now _ba.py will be downloaded in the Downloads Folder.
 * Open Downloads folder in File Explorer and copy _ba.py to the python folder which is there in Froemling Folder.
 
-Here we have downloaded _ba.py, which is a dummy module. **The actual real _ba.py** _exists inside the game_. **Without having the dummy _ba.py in our python folder**, our _IDE would not work and give errors_. Nutshell: It helps our IDEs to work properly while compiling scripts. 
+Here we have downloaded _ba.py, which is a dummy module. **The actual real _ba.py** _exists inside the game_. **Without having the dummy _ba.py in our python folder**, our _IDEs would not work and give errors_. Nutshell: It helps our IDEs to work properly while compiling scripts. 
 
 ### Step 5
 * Open Pydroid 3, Click on 3 horizontal dots in the top left corner, Click on Terminal.A screen will appear.
