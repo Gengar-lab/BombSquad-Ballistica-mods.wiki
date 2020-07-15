@@ -1,4 +1,5 @@
 #Requirements
+
 *You need to have little knowledge of how to *change directory* using _cd_.
 *Your Device must have *_400+ mb of space._*
 *Have BombSquad installed on your Device.
