@@ -5,7 +5,9 @@
 * Have BombSquad installed on your Device.
 * You have to install:
   - My App Sharer (By Jones Chi), 
-  - Pydroid 3,
+
+  - Pydroid 3,
+
   - Pydroid Repository Plugin 
 
 from Play Store.**(NOT SPONSORED)**
