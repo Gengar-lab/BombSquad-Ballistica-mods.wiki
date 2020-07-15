@@ -12,7 +12,7 @@
 * You have to install _ES File Explorer File Manager **v4.1.9.5.2**_ from Google or anywhere else.
 
 # Caution
-After installing ES File Explorer, **Restrict the app's Data and Wifi Usage** and **disable Auto-Update** in its Settings. _Since it was removed from Play Store because of **[Data Theft](https://www.androidpolice.com/2019/01/18/es-file-explorer-vulnerability-leaves-your-files-exposed-to-anyone-on-the-same-network/?amp)**._
+After installing ES File Explorer, **Restrict the app's Data and Wifi Usage** and **disable Auto-Update** in its Settings. _Since it was removed from Play Store because of **[Data Theft](https://www.androidpolice.com/2019/01/18/es-file-explorer-vulnerability-leaves-your-files-exposed-to-anyone-on-the-same-network/?amp)** and **[Fraud](https://www.google.com/url?sa=t&source=web&rct=j&url=https://en.m.wikipedia.org/wiki/ES_File_Explorer&ved=2ahUKEwjTnquU8s7qAhXaF3IKHc0JCxwQFjAEegQICxAJ&usg=AOvVaw1jAo58Z5Nl9WWzVqg3u4fk)**._
 
 # Setup Steps
 **Step 1**
