@@ -1,22 +1,22 @@
-#Requirements
+# Requirements
 
-*You need to have little knowledge of how to *change directory* using _cd_.
-*Your Device must have *_400+ mb of space._*
-*Have BombSquad installed on your Device.
-*You have to install:
- *My App Sharer (By Jones Chi), 
- *Pydroid 3,
- *Pydroid Repository Plugin 
+* You need to have little knowledge of how to *change directory* using _cd_.
+* Your Device must have *_400+ mb of space._*
+* Have BombSquad installed on your Device.
+* You have to install:
+ * My App Sharer (By Jones Chi), 
+ * Pydroid 3,
+ * Pydroid Repository Plugin 
 from Play Store.*(NOT SPONSORED)*
-*You have to install _ES File Explorer File Manager *v4.1.9.5.2*_ from Google or anywhere else.
+* You have to install _ES File Explorer File Manager *v4.1.9.5.2*_ from Google or anywhere else.
 
-#Caution
+# Caution
 After installing ES File Explorer, *Restrict the app's Data and Wifi Usage* and *disable Auto-Update* in its Settings. _Since it was removed from Play Store because of Data theft._
 
-#Doubts 
+# Doubts 
 For any doubts, Contact me.
 
-#Setup Steps
+# Setup Steps
 1. Open My App Sharer, Click on BombSquad, Click on Share, Export to SD. Now choose the location where you want to save the apk. (Let us suppose assume location Download)
 
 2. Open Es File Explorer, Go to Downloads, Long Click on BombSquad apk, A list of options will appear on bottom screen, Click on More, Click on Open as, Click on Other, Click on Es Zip Viewer, Click on This time only,Now Click on assets, ballistica_files, ba_data, Long click on python and with it select python-site-packages and data. Tap on Extract and then on Ok. 
