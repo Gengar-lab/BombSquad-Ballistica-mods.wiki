@@ -1,3 +1,8 @@
+# Overview
+This page will help you to set up Coding Environment on Android. You can create, compile, debug, and format your mods in this environment. 
+
+This isn't the info of how to 'make prefab' for Android. 
+
 # Requirements
 
 * You need to have little knowledge of how to **change directory** using _cd_.
