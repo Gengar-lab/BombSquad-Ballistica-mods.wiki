@@ -15,7 +15,7 @@
 After installing ES File Explorer, **Restrict the app's Data and Wifi Usage** and **disable Auto-Update** in its Settings. _Since it was removed from Play Store because of **[Data Theft](https://www.androidpolice.com/2019/01/18/es-file-explorer-vulnerability-leaves-your-files-exposed-to-anyone-on-the-same-network/?amp)** and **[Fraud](https://en.m.wikipedia.org/wiki/ES_File_Explorer)**._
 
 # Setup Steps
-**Step 1**
+### Step 1**
 * Open My App Sharer.
 * Click on BombSquad, Share, Export to SD.
 * Now choose the location where you want to save the apk. (Let us suppose assume location _Downloads_)
