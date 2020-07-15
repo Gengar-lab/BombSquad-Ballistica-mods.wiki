@@ -38,6 +38,7 @@ Here we now have extracted the inner files/scripts of BombSquad which we need.
 * Now delete _assets_ folder.
 
 Here we have simplified the directory structure. 
+
 **Step 4**
 * Now open the [Ballistica Repo](https://github.com/efroemling/ballistica) on Google Chrome.
 * Click on assets, src, ba_data/python, _ba.py.
