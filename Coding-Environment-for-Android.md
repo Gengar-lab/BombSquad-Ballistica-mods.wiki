@@ -64,7 +64,7 @@ I(Benefit-Zebra) usually prefers to use Es File Explorer. But then, its your cho
 
 # Compilation and Debugging
 
-After you have written your code, move your file to Froemling/python. Open your file in Pydroid 3 and click on Run/Play Button.
+Once you have written your code, move your file to Froemling/python. Open your file in Pydroid 3 and click on Run/Play Button.
 
 If there are no errors, it will show [program finished].
 
