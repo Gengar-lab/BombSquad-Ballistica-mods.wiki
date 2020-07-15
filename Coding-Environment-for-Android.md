@@ -21,6 +21,7 @@ After installing ES File Explorer, **Restrict the app's Data and Wifi Usage** an
 * Now choose the location where you want to save the apk. (Let us suppose assume location _Downloads_)
 
 Here we saved the BombSquad apk. 
+
 **Step 2**
 * Open Es File Explorer.
 * Go to Downloads, Long Click on BombSquad apk, A list of options will appear on bottom screen, Click on More, Open as, Other, Es Zip Viewer,  This time only.
