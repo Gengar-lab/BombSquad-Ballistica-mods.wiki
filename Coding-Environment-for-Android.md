@@ -37,12 +37,11 @@ After installing ES File Explorer, **Restrict the app's Data and Wifi Usage** an
 * Now open the [Ballistica Repo](https://github.com/efroemling/ballistica) on Google Chrome.
 * Click on assets, src, ba_data/python, _ba.py.
 * Click on Raw Button, Now click on 3 vertical dots in the up left corner and then click on download webpage button.
-
-**Step 5**
 * Now _ba.py will be downloaded in the Downloads Folder.
 * Open Downloads folder in File Explorer and copy _ba.py to the python folder which is there in Froemling Folder.
 
-**Step 6**
+Here we have downloaded _ba.py, it is a dummy module. Actually, the real _ba.py exists inside the game. Without having the dummy _ba.py, our IDE would give errors. 
+**Step 5**
 * Open Pydroid 3, Click on 3 horizontal dots in the top left corner, Click on Terminal.A screen will appear.
 * Type ```pip install pylib``` and press done. Now wait till pylib is installed. After that type ```pip install autopep8```.
 * After both are installed you can exit Pydroid 3.
