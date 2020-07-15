@@ -4,8 +4,7 @@
 * Your Device must have **_400+ mb of space._**
 * Have BombSquad installed on your Device.
 * You have to install:
-
-  * My App Sharer (By Jones Chi), 
+  * My App Sharer (By Jones Chi), 
   * Pydroid 3,
   * Pydroid Repository Plugin 
 
