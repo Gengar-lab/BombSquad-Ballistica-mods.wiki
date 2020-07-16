@@ -75,7 +75,7 @@ Here we have **installed our IDE**.
 
 Now your Setup is Ready for Coding.
 
-# Coding IDE
+# Coding in IDE
 You can open and edit .py files on both Es File Explorer(Editor) and Pydroid 3(IDE)
 
 I(Benefit-Zebra) usually prefers to use Es File Explorer. But then, its your choice.
