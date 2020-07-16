@@ -1,7 +1,7 @@
 # Overview
 This page will help you to set up Coding Environment on Android. You can create, compile, debug, and format your mods in this environment. 
 
-Note: **This isn't the info of how to 'make prefab' for Android.**
+Note: **This isn't the info of how to '_make prefab_' for Android.**
 
 # Requirements
 
@@ -60,9 +60,17 @@ Here we have downloaded _ba.py, which is a dummy module. **The actual real _ba.p
 
 Here we have **downloaded all the necessary packages** to work with compiling of scripts. 
 
-If you have experience with Pycharm or any other IDE, and want to use IDEs which are in computer, continue to follow the following steps. 
+If you **have experience with Pycharm or any other IDE**, and _want to use computer-like IDEs_, continue to follow the following steps. 
 
+### Step 6
+* Open Pydroid Terminal and type ```pip install nodejs``` and press enter. After this is installed type ```pip install ipynb-py-convert``` and press enter. 
 
+Here we have **downloaded necessary packages** to work with IDE called JupyterLab. 
+
+### Step 7
+* Type ```pip install jupyterlab``` and press enter. 
+
+Here we have installed our IDE.
 
 Now your Setup is Ready for Coding.
 
