@@ -76,9 +76,16 @@ Here we have **installed our IDE**.
 Now your Setup is Ready for Coding.
 
 # Coding in IDE
-You can open and edit .py files on both Es File Explorer(Editor) and Pydroid 3(IDE)
+### Es File Explorer
+It is a Editor not IDE. You can use it to edit .py files but to run file, you will need Pydroid 3 or JupyterLab. 
 
-I(Benefit-Zebra) usually prefers to use Es File Explorer. But then, its your choice.
+### Pydroid 3
+You can code and run the script in this IDE itself. It also has dark mode. 
+
+### JupyterLab
+To use Jupyter Lab you will need to do the following steps. 
+
+* 
 
 # Compilation and Debugging
 ### Pydroid 3
