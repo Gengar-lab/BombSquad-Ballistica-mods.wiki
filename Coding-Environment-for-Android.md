@@ -60,7 +60,9 @@ Here we have downloaded _ba.py, which is a dummy module. **The actual real _ba.p
 
 Here we have **downloaded all the necessary packages** to work with compiling of scripts. 
 
+----------------
 If you **have experience with Pycharm or any other IDE**, and _want to use computer-like IDEs_, continue to follow the following steps. 
+----------------
 
 ### Step 6
 * Open Pydroid Terminal and type ```pip install nodejs``` and press enter. After this is installed type ```pip install ipynb-py-convert``` and press enter. 
