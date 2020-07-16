@@ -28,8 +28,8 @@ After installing ES File Explorer, **Restrict the app's Data and Wifi Usage** an
 Here we **saved the BombSquad apk**. 
 
 ### Step 2
-* Open Es File Explorer.
-* Go to Downloads, Long Click on BombSquad apk, A list of options will appear on bottom screen, Click on More, Open as, Other, Es Zip Viewer,  This time only.
+* Open ES File Explorer.
+* Go to Downloads, Long Click on BombSquad apk, A list of options will appear on bottom screen, Click on More, Open as, Other, ES Zip Viewer,  This time only.
 * Now Click on assets, ballistica_files, ba_data, Long click on python and with it select python-site-packages and data. 
 * Tap on Extract and then on Ok. 
 
@@ -76,7 +76,7 @@ Here we have **installed our IDE**.
 Now your Setup is Ready for Coding.
 
 # Coding in IDE
-### Es File Explorer
+### ES File Explorer
 It is a Editor not IDE. You can use it to edit .py files but to run file, you will need Pydroid 3 or JupyterLab. 
 
 ### Pydroid 3
