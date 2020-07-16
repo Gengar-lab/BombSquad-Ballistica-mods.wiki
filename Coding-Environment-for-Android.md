@@ -94,7 +94,7 @@ Else you can create a new file in JupyterLab.
 * After editing code, you can [compile and run](#jupyterlab-1) the code. 
 * After Saving the file, you will need to convert the file back to .py.To do that, go to your workspace where file is present using cd in Pydroid Terminal. Type ```ipynb-py-convert <filename>.ipynb <filename>.py```
 
-JupyterLab alao has dark theme. 
+JupyterLab also has dark theme. 
 
 Now it depends on you which IDE to use. If you are familoar with computer IDEs, go with JupyterLab which will give you a good experience. Else you can use Pydroid 3.And to edit code, you can use any of the three. I(Benefit-Zebra) usually uses ES File Explorer to edit my code. 
 
