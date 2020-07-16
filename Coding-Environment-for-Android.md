@@ -89,7 +89,7 @@ To use Jupyter Lab you will need to do the following steps.
 
 * Now navigate to your workspace. 
 
-If you are going to use existing file, go to your Workspace where file is present using cd in terminal and type ```ipynb-py-convert <filename>.py <filename>.ipynb (This is to be done because this ODE can only open .ipynb files. No code data will be lost) 
+If you are going to use existing file, go to your Workspace where file is present using cd in terminal and type ```ipynb-py-convert <filename>.py <filename>.ipynb``` (This is to be done because this ODE can only open .ipynb files. No code data will be lost) 
 Else you can create a new file in JupyterLab. 
 
 * After editing code, you can compile and run the code. 
