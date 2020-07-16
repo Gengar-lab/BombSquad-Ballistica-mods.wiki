@@ -86,13 +86,15 @@ You can code and run the script in this IDE itself. It also has dark mode.
 To use Jupyter Lab you will need to do the following steps. 
 
 * Open Pydroid 3 Terminal and type ```jupyter lab```. A Chrome page will open. Chooose desktop site on Chrome. This page will be your IDE. 
-
 * Now navigate to your workspace. 
 
 If you are going to use existing file, go to your Workspace where file is present using cd in terminal and type ```ipynb-py-convert <filename>.py <filename>.ipynb``` (This is to be done because this IDE can only open .ipynb files. No code data will be lost) 
 Else you can create a new file in JupyterLab. 
 
 * After editing code, you can [compile and run](#jupyterlab-1) the code. 
+
+
+
 # Compilation and Debugging
 ### Pydroid 3
 Once you have written your code, move your file to Downloads/Froemling/python. Open your file in Pydroid 3 and click on Run/Play Button.
