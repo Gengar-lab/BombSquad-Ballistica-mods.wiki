@@ -1,5 +1,5 @@
 # Overview
-This page will help you to set up Coding Environment on Android. You can create, compile, debug, and format your mods in this environment. 
+This page will help you to set up Coding Environment on Android. You can create, compile, debug, and format your mods in this environment. You can also create computer-like IDE on your Device. 
 
 Note: **This isn't the info of how to '_make prefab_' for Android.**
 
