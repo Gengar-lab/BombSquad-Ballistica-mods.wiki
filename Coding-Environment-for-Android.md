@@ -81,11 +81,12 @@ You can open and edit .py files on both Es File Explorer(Editor) and Pydroid 3(I
 I(Benefit-Zebra) usually prefers to use Es File Explorer. But then, its your choice.
 
 # Compilation and Debugging
-
+### Pydroid 3
 Once you have written your code, move your file to Downloads/Froemling/python. Open your file in Pydroid 3 and click on Run/Play Button.
 
 If there are no errors, it will show [program finished].
 
+### JupyterLab
 On JupyterLab, you can tap on the Run button in the Top Bar.
 
 It will only show Syntax errors. User Error and Runtime Error has to be handled by you as usual.
