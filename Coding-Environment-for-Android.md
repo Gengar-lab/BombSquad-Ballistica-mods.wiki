@@ -92,7 +92,7 @@ If you are going to use existing file, go to your Workspace where file is presen
 Else you can create a new file in JupyterLab. 
 
 * After editing code, you can [compile and run](#jupyterlab-1) the code. 
-
+* After Saving the file, you will need to convert the file back to .py.To do that, go to your workspace where file is present using cd in Pydroid Terminal. Type ```ipynb-py-convert <filename>.ipynb <filename>.py```
 
 
 # Compilation and Debugging
