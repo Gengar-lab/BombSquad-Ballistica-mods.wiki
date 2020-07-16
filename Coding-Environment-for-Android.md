@@ -1,12 +1,12 @@
 # Overview
 This page will help you to set up Coding Environment on Android. You can create, compile, debug, and format your mods in this environment. 
 
-Note: **This isn't the info of how to 'make prefab' for Android. **
+Note: **This isn't the info of how to 'make prefab' for Android.**
 
 # Requirements
 
 * You need to have little knowledge of how to **change directory** using _cd_.
-* Your Device must have **_400+ mb of space._**
+* Your Device must have **_500+ mb of space._**
 * Have BombSquad installed on your Device.
 * You have to install:
   1. My App Sharer (By Jones Chi), 
