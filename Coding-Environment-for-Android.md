@@ -86,6 +86,8 @@ Once you have written your code, move your file to Downloads/Froemling/python. O
 
 If there are no errors, it will show [program finished].
 
+On JupyterLab, you can tap on the Run button in the Top Bar.
+
 It will only show Syntax errors. User Error and Runtime Error has to be handled by you as usual.
 
 # Formatting code
